@@ -4,4 +4,4 @@ idna==3.2
 psycopg2==2.9.1
 requests==2.26.0
 pyinstaller @ https://github.com/pyinstaller/pyinstaller/archive/develop.zip
-urllib3==1.26.6
+urllib3==2.6.0
